@@ -85,6 +85,7 @@ These services may lack an established reputation, sufficient user feedback, or 
 | [SwapRouter](https://swaprouter.app/) | Aggregator | Nov 2026 | Provider-dependent | :link: 50%* | :green_heart: | :purple_heart: [URL](http://k35pbegsvajwhmmgtpq3km2qtfckatmyvoctwbxokfxpp2qqfbcdvfid.onion) | 🟡 Unverified | Non-custodial (claimed), [No-JS](https://swaprouter.app/nojs), no independent reviews |
 | [VertEXchange](https://vertexchange.pro/) | Exchange / Aggregator | Aug 2026 | Provider-dependent | :heavy_minus_sign: | ❔ Untested | :heavy_minus_sign: | 🟡 Unverified | No account required (claimed), XMR/ZEC support, no independent user reviews |
 | [NoveraSwap](https://noveraswap.com/) | Aggregator | Nov 2026 | Provider-dependent | 🔗 40%* | ❔ Untested | 💜 [URL](http://gjitvelupmqsvgvs2pqnngzjgcvpy2ahkpmq3cxgrvf3c7j3z3suhoid.onion) | 🟡 Unverified | Non-custodial (claimed), signed receipts, No-JS via Onion (claimed), no independent user reviews |
+| [ChainSwap](https://chainswap.io/) | Aggregator | May 2024 (relaunched Dec 2026) | Provider-dependent | 🔗 0.3% (claimed) | ❔ Untested | ➖ | 🟡 Unverified | No account required, provider-dependent refunds, limited user feedback ([TP](https://www.trustpilot.com/review/chainswap.io), [BT](https://bitcointalk.org/index.php?topic=5497094.0)) |
 
 Services may be moved to the main list after personal testing and sufficient evidence of reliable operation.
 
