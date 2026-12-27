@@ -85,6 +85,7 @@ New or insufficiently reviewed services. Their inclusion is not a recommendation
 | [ChainSwap](https://chainswap.io/) | ❓ | 🧩 | 🔀 | 🔍 | 🔀 | 🔗 0.3%? | ❓ | ➖ | [⭐](https://www.trustpilot.com/review/chainswap.io) · [📑](https://bitcointalk.org/index.php?topic=5497094.0) | May 2024; relaunch Dec 2026. Publishes risk-based KYC. [AML/KYC](https://chainswap.io/aml-kyc) · [Terms](https://chainswap.io/terms) |
 | [MeritSwap](https://meritswap.com) | ❓ | 🧩 | 🔀 | 🔀 | 🔀 | ➖ | ❓ | ➖ | [📑](https://bitcointalk.org/index.php?topic=5601936.0) | Nov 2026; routes across protocols, advertises zero added fee; [open-source core](https://github.com/MeritSwap/merit-core) not independently retrieved. |
 | [Changoo](https://changoo.io/) | ❓ | 🔄 | ⏳ | 🔍 | ↩️ | 🔗 0.15%? | ❓ | ➖ | [⭐](https://www.trustpilot.com/review/changoo.io) | Oct 2026; accountless swaps with fixed and floating rates; risk-based KYC and refund on refusal claimed by provider. No independent operational evidence. [AML/KYC](https://changoo.io/aml-kyc) · [Terms](https://changoo.io/terms) |
+| [SwapKing](https://swapking.io/) | ❓ | 🔄 | ⏳ | 🔍 | ❓ | 🔗 0.4%+ V? | ❓ | ➖ | [⭐](https://www.trustpilot.com/review/swapking.io) | 2025; accountless swaps with fixed and floating rates; risk-based KYC. Limited independent reviews; operational reliability not verified. [AML/KYC](https://swapking.io/aml-kyc) |
 
 ## Archived & Avoid
 
