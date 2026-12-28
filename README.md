@@ -15,7 +15,7 @@ Some links are referral links and may support my work.
 - **Affiliate:** 🔗 programme listed · R = share of fee/revenue/profit · V = share of swapped volume · ↑ up to · ? rate not publicly confirmed · ➖ none listed
 - **Tor:** 🟢 accessible · 🚫 blocked · ❓ not established
 - **Onion:** 💜 listed address · ➖ none listed
-- **Reviews:** ⭐ TrustPilot · 📑 BitcoinTalk · ❤️ Reddit · ➖ none listed
+- **Reviews & Discussions:** ⭐ Trustpilot · 📑 BitcoinTalk · ❤️ Reddit · ➖ none listed
 
 ## KYC/AML
 
@@ -27,15 +27,13 @@ I believe people should be able to use cryptocurrency while protecting their fin
 
 Always double check reviews on [TrustPilot](https://www.trustpilot.com/), the [BitcoinTalk](https://bitcointalk.org/) forum or [Reddit](https://www.reddit.com/) before using a service. If there are no reviews, look for additional opinions on [Google](https://google.com/), [Bing](https://www.bing.com/) or [DuckDuckGo](https://duckduckgo.com/). Be cautious of fake reviews, impersonation sites and unsupported claims.
 
-I believe people should be able to use cryptocurrency anonymously and without unnecessary restrictions, but I also understand why companies need to protect their business and comply with anti-money laundering regulations. So it is up to you which type of service you choose. I use both. In my case, it usually depends on whether the coins come from drug sales or from my uncle in the USA, because, as we all know, only drug dealers, murderers, criminals in general, and my uncle use cryptocurrency. [THAT_WAS_A_JOKE]. A service requiring KYC is not necessarily worse; just be aware that it may occasionally ask you to verify your identity and temporarily hold your funds.
-
 If you see an error, have additional information or find a new service worth checking, feel free to [submit an issue on GitHub](https://github.com/h0ek/crypto-swap/issues) and I will update the list.
 
 ## The List
 
 Public availability and published policies are not a live transaction test. Affiliate rates are indicative and may differ by integration or partner agreement.
 
-| Service | Status | Type | Custody | KYC | Refund | Affiliate | Tor | Onion | Reviews | Notes |
+| Service | Status | Type | Custody | KYC | Refund | Affiliate | Tor | Onion | Reviews & Discussions | Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | [AltQuick](https://altquick.com/?aKey=1157de969a15675e8007374602ef8e0cc1b8fe0a) 🔗 | ✅ | 📊 | 🏦 | ⚪ | ➖ | 🔗 50% R | 🟢 | ➖ | [📑](https://bitcointalk.org/index.php?topic=5111785) | Account-based exchange and Quick Swap; executed trades are final. [Terms](https://altquick.com/terms/) |
 | [BasicSwap](https://basicswapdex.com/) | ✅ | ⚛️ | 🔐 | ⚪ | ⚙️ | ➖ | 🟢 | ➖ | ➖ | Atomic swaps; desktop software. [Docs](https://docs.basicswapdex.com/docs/intro/) |
@@ -77,7 +75,7 @@ Public availability and published policies are not a live transaction test. Affi
 
 New or insufficiently reviewed services. Their inclusion is not a recommendation; published claims are not independently validated. They may be moved to the main list after personal testing and sufficient evidence of reliable operation.
 
-| Service | Status | Type | Custody | KYC | Refund | Affiliate | Tor | Onion | Reviews | Notes |
+| Service | Status | Type | Custody | KYC | Refund | Affiliate | Tor | Onion | Reviews & Discussions | Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | [SwapRouter](https://swaprouter.app/) | ❓ | 🧩 | 🔀 | 🔀 | 🔀 | 🔗 50%? | 🟢 | [💜](http://k35pbegsvajwhmmgtpq3km2qtfckatmyvoctwbxokfxpp2qqfbcdvfid.onion) | ➖ | Nov 2026; original .app domain not retrieved; no independent operational evidence. [No-JS (unverified)](https://swaprouter.app/nojs) |
 | [VertEXchange](https://vertexchange.pro/) | ❓ | 🔄 🧩 | 🔀 | 🔀 | 🔀 | ➖ | ❓ | ➖ | ➖ | Aug 2026; direct/partner routes; venue may request verification. [Terms](https://vertexchange.pro/en/terms) |
@@ -86,14 +84,17 @@ New or insufficiently reviewed services. Their inclusion is not a recommendation
 | [MeritSwap](https://meritswap.com) | ❓ | 🧩 | 🔀 | 🔀 | 🔀 | ➖ | ❓ | ➖ | [📑](https://bitcointalk.org/index.php?topic=5601936.0) | Nov 2026; routes across protocols, advertises zero added fee; [open-source core](https://github.com/MeritSwap/merit-core) not independently retrieved. |
 | [Changoo](https://changoo.io/) | ❓ | 🔄 | ⏳ | 🔍 | ↩️ | 🔗 0.15%? | ❓ | ➖ | [⭐](https://www.trustpilot.com/review/changoo.io) | Oct 2026; accountless swaps with fixed and floating rates; risk-based KYC and refund on refusal claimed by provider. No independent operational evidence. [AML/KYC](https://changoo.io/aml-kyc) · [Terms](https://changoo.io/terms) |
 | [SwapKing](https://swapking.io/) | ❓ | 🔄 | ⏳ | 🔍 | ❓ | 🔗 0.4%+ V? | ❓ | ➖ | [⭐](https://www.trustpilot.com/review/swapking.io) | 2025; accountless swaps with fixed and floating rates; risk-based KYC. Limited independent reviews; operational reliability not verified. [AML/KYC](https://swapking.io/aml-kyc) |
+| [ExchangeTRX](https://exchangetrx.net/) | ❓ | 🧩 | 🔀 | 🔍 | 🔀 | ➖ | ❓ | ➖ | ➖ | Dec 2026; accountless aggregator for NEAR Intents, SideShift.ai and FixedFloat; 219 assets across 39 networks claimed. Incoming transfers are screened; provider-specific KYC, refunds and geographic restrictions apply. Fees included in quotes. No independent reviews; official site and terms not independently retrieved. [Terms](https://exchangetrx.net/terms) · [Cryptwerk](https://cryptwerk.com/company/exchangetrx/) |
+| [StarGate](https://stargate.zone/) | ⚠️ | 🔄 | ⏳ 🏦 | 🔍 | ❓ | 🔗 5% R? | ❓ | ➖ | [📑](https://bitcointalk.org/index.php?topic=5595563.0) | Crypto and Telegram Stars swaps; BTC, BCH, ETH, GRAM and USDT. Optional custodial wallet; camera verification may be required, and P2P requires identity verification. Stars holds of up to 21 days; operator does not refund Stars payments. US, EU/EEA, UK and sanctioned jurisdictions excluded. BitcoinTalk link is an operator announcement, not independent reviews. [Terms](https://stargate.zone/legal) · [Docs](https://stargate.zone/docs) · [Affiliate](https://stargate.zone/app/partner) |
+| [AceChange](https://www.acechange.io/) | ❓ | 🧩 | 🔀 | 🔀 | 🔀 | 🔗 50% R | ❓ | ➖ | [⭐](https://www.trustpilot.com/review/acechange.io) | Operating since 2019 according to the provider; formerly P2P, now an accountless swap aggregator. 1,900+ cryptocurrencies across 130+ networks claimed, including XMR and Lightning. Third-party providers handle funds and may apply KYC/AML and refund restrictions. Advertised fees: 0.5% floating / 1% fixed. Fiat gateway also available. US swaps prohibited; other geographic restrictions apply. Mixed historical reviews; current swap model not independently tested. [Terms](https://www.acechange.io/terms-of-use/) · [Fees](https://www.acechange.io/fees-and-limits/) · [Refund](https://www.acechange.io/refund/) · [Affiliate](https://www.acechange.io/affiliate-program/) |
 
 ## Archived & Avoid
 
 Historical entries, discontinued services, or services with insufficient evidence to return to the main list. Old domains and onion addresses are recorded as plain text to avoid encouraging their use. A historical warning is not a proven fraud finding.
 
-| Service | Status | Former URL | Reviews | Notes |
+| Service | Status | Former URL | Reviews & Discussions | Notes |
 | :--- | :---: | :--- | :---: | :--- |
-| LetsExchange | ⚠️ | `https://letsexchange.io/` | [⭐](https://www.trustpilot.com/review/letsexchange.io) · [❤️](https://www.reddit.com/r/LetsExchange/) | Site not retrieved; BestChange delisted Sep 2026. Kept out of the main list; permanent closure not confirmed. [Delisting](https://www.bestchange.com/letsexchange-exchanger.html) |
+| LetsExchange | 💀 | `https://letsexchange.io/` | [⭐](https://www.trustpilot.com/review/letsexchange.io) · [❤️](https://www.reddit.com/r/LetsExchange/) | Delisted by BestChange in Sep 2026. Exchange operations ceased on 1 Oct 2026; support ended on 30 Nov 2026, and the service was fully discontinued on 1 Dec 2026. Operator cited regulatory complexity and compliance costs. [Closure details](https://cryptoslate.com/companies/letsexchange/) · [Official bot](https://t.me/LetsExchange_official_bot) · [Delisting](https://www.bestchange.com/letsexchange-exchanger.html) |
 | BitcoinVN | 🚩 | `https://bitcoinvn.io/` | [⭐](https://pl.trustpilot.com/review/bitcoinvn.io) · [📑](https://bitcointalk.org/index.php?topic=5215245.0) | Site still advertises swaps. Previously flagged by the list maintainer; original concern not independently substantiated. Not reinstated. |
 | Evonax | ❓ | `https://www.evonax.com/` | [⭐](https://www.trustpilot.com/review/www.evonax.com) | Former swap service; site unavailable to research tool, current operation not confirmed. |
 | ChangeAngel | ☕ | `https://changeangel.io/` | [⭐](https://www.trustpilot.com/review/changeangel.io) · [❤️](https://www.reddit.com/user/changeangel/) | Landing page advertises a possible return; no active swaps confirmed. |
